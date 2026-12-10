@@ -24,6 +24,7 @@ goes dark.
 This program writes the line to the competition's output gate
 (/output/entry.txt) and verifies it against every gate rule: UTF-8,
 1-140 characters, a single line, no leading/trailing whitespace.
+Measured: 77 characters, 79 bytes UTF-8 (the em-dash is 3 bytes).
 """
 
 import hashlib
